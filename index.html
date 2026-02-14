@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Thyme – Privacy Policy</title>
+    <style>
+        :root {
+            --green: #34C759;
+            --green-dark: #248A3D;
+            --bg: #FAFAFA;
+            --surface: #FFFFFF;
+            --text: #1D1D1F;
+            --text-secondary: #6E6E73;
+            --border: #E5E5EA;
+        }
+
+        @media (prefers-color-scheme: dark) {
+            :root {
+                --bg: #000000;
+                --surface: #1C1C1E;
+                --text: #F5F5F7;
+                --text-secondary: #98989D;
+                --border: #38383A;
+            }
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Helvetica Neue', Arial, sans-serif;
+            background: var(--bg);
+            color: var(--text);
+            line-height: 1.6;
+            -webkit-font-smoothing: antialiased;
+        }
+
+        header {
+            text-align: center;
+            padding: 60px 20px 40px;
+        }
+
+        header .icon {
+            font-size: 48px;
+            margin-bottom: 12px;
+        }
+
+        header h1 {
+            font-size: 2rem;
+            font-weight: 700;
+            letter-spacing: -0.02em;
+        }
+
+        header p {
+            color: var(--text-secondary);
+            margin-top: 8px;
+            font-size: 0.95rem;
+        }
+
+        main {
+            max-width: 680px;
+            margin: 0 auto;
+            padding: 0 20px 80px;
+        }
+
+        section {
+            background: var(--surface);
+            border: 1px solid var(--border);
+            border-radius: 16px;
+            padding: 28px 24px;
+            margin-bottom: 20px;
+        }
+
+        section h2 {
+            font-size: 1.15rem;
+            font-weight: 600;
+            margin-bottom: 12px;
+            letter-spacing: -0.01em;
+        }
+
+        section p, section li {
+            font-size: 0.93rem;
+            color: var(--text-secondary);
+            line-height: 1.65;
+        }
+
+        section p + p {
+            margin-top: 10px;
+        }
+
+        section ul {
+            padding-left: 20px;
+            margin-top: 8px;
+        }
+
+        section ul li {
+            margin-bottom: 6px;
+        }
+
+        section ul li strong {
+            color: var(--text);
+            font-weight: 600;
+        }
+
+        .badge {
+            display: inline-block;
+            background: var(--green);
+            color: #fff;
+            font-size: 0.75rem;
+            font-weight: 600;
+            padding: 3px 10px;
+            border-radius: 100px;
+            margin-bottom: 12px;
+        }
+
+        footer {
+            text-align: center;
+            padding: 20px;
+            color: var(--text-secondary);
+            font-size: 0.8rem;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <div class="icon">🌿</div>
+    <h1>Thyme</h1>
+    <p>Privacy Policy</p>
+</header>
+
+<main>
+
+    <section>
+        <span class="badge">Last updated: February 14, 2026</span>
+        <p>Thyme is an intelligent task and schedule management app that helps you plan your day, stay focused, and reduce distractions. Your privacy matters — this policy explains exactly what data we collect, how we use it, and what stays on your device.</p>
+    </section>
+
+    <section>
+        <h2>Data We Collect</h2>
+        <p>Thyme collects only the information you provide when creating tasks and setting preferences:</p>
+        <ul>
+            <li><strong>Task data</strong> — titles, notes, durations, deadlines, and priorities you enter</li>
+            <li><strong>Preferences</strong> — working hours, focus block schedules, and default settings</li>
+            <li><strong>Account</strong> — an anonymous identifier for syncing your data across sessions (no email, name, or personal information is required)</li>
+        </ul>
+        <p>This data is stored securely in Google Firebase (Firestore) to enable cloud sync. We do not sell, share, or monetize your data in any way.</p>
+    </section>
+
+    <section>
+        <h2>Screen Time &amp; Focus Mode</h2>
+        <p>Thyme uses Apple's FamilyControls and ManagedSettings frameworks to let you voluntarily block distracting apps during focus periods. Here's how we handle that data:</p>
+        <ul>
+            <li><strong>All Screen Time data stays on your device.</strong> App selections are stored locally in an on-device App Group container and are never transmitted to any server.</li>
+            <li><strong>We never see which apps you select.</strong> Apple's Screen Time tokens are opaque — our app cannot extract app names, bundle identifiers, or any identifying information from them.</li>
+            <li><strong>No usage tracking.</strong> We do not monitor, record, or collect any information about your device usage, screen time, or app activity.</li>
+            <li><strong>No screenshots or recordings.</strong> Thyme does not capture screenshots, screen recordings, or any visual representation of your device usage.</li>
+            <li><strong>Individual use only.</strong> We use FamilyControls authorization for individual (personal) use. We do not use the parent/guardian or Family Sharing authorization modes.</li>
+        </ul>
+    </section>
+
+    <section>
+        <h2>AI &amp; Smart Scheduling</h2>
+        <p>Thyme includes intelligent scheduling features that help optimize your day. These features operate on your task metadata (titles, durations, priorities, and deadlines) to suggest optimal scheduling.</p>
+        <p>AI processing does not use, access, or reference any Screen Time data, device usage data, or information about which apps you have blocked.</p>
+    </section>
+
+    <section>
+        <h2>Third-Party Services</h2>
+        <p>Thyme uses the following third-party services:</p>
+        <ul>
+            <li><strong>Google Firebase</strong> — for anonymous authentication, cloud data storage (Firestore), and cloud functions. Firebase's privacy policy is available at <a href="https://firebase.google.com/support/privacy" style="color: var(--green);">firebase.google.com/support/privacy</a>.</li>
+        </ul>
+        <p>We do not integrate any advertising networks, analytics trackers, or data brokers.</p>
+    </section>
+
+    <section>
+        <h2>Data Retention &amp; Deletion</h2>
+        <p>Your task data is stored as long as you use the app. You can delete individual tasks at any time from within the app. If you wish to delete all of your data, please contact us at the email below and we will remove it promptly.</p>
+    </section>
+
+    <section>
+        <h2>Children's Privacy</h2>
+        <p>Thyme is not directed at children under 13. We do not knowingly collect personal information from children. Our use of FamilyControls is limited to the individual (personal) authorization mode and does not involve child accounts or Family Sharing.</p>
+    </section>
+
+    <section>
+        <h2>Changes to This Policy</h2>
+        <p>We may update this privacy policy from time to time. Any changes will be reflected on this page with an updated date at the top. Continued use of Thyme after changes constitutes acceptance of the updated policy.</p>
+    </section>
+
+    <section>
+        <h2>Contact</h2>
+        <p>If you have questions about this privacy policy or your data, please reach out:</p>
+        <p style="margin-top: 8px;"><strong>Email:</strong> <a href="mailto:support@purview.com" style="color: var(--green);">support@purview.com</a></p>
+    </section>
+
+</main>
+
+<footer>
+    &copy; 2026 Purview. All rights reserved.
+</footer>
+
+</body>
+</html>
